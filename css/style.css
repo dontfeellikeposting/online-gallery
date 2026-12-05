@@ -120,6 +120,38 @@ u {
     line-height: var(--header-line-height);
 }
 
+/* Pill buttons: filled (gallery/404 -> info) and outline (info -> gallery) */
+.nav-pill {
+    font-family: "Liberation Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 0.5rem 1rem;
+    border: 1px solid #101010;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-pill--filled {
+    background-color: #101010;
+    color: #ffffff;
+}
+
+.nav-pill--filled:hover {
+    opacity: 0.75;
+}
+
+.nav-pill--outline {
+    background-color: #ffffff;
+    color: #101010;
+}
+
+.nav-pill--outline:hover {
+    background-color: #101010;
+    color: #ffffff;
+    opacity: 1;
+}
+
 .nav-link:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 2px;
